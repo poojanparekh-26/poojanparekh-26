@@ -1,129 +1,90 @@
-<!-- Header banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2EA043&height=140&section=header&text=Poojan%20Parekh&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%" alt="Header"/>
-
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=600&lines=Backend+and+full-stack+builder.;Machine+learning+on+the+side.;Competitive+programmer." alt="Typing SVG"/>
-
-<br/>
-
-![Degree](https://img.shields.io/badge/B.Tech-Computer%20Science%20%26%20Engineering-0D1117?style=flat-square&labelColor=0D1117&color=2EA043)
-![University](https://img.shields.io/badge/Nirma%20University-2024--2028-0D1117?style=flat-square&labelColor=0D1117&color=2EA043)
-![Location](https://img.shields.io/badge/Ahmedabad-Gujarat%2C%20India-0D1117?style=flat-square&labelColor=0D1117&color=2EA043&logo=googlemaps&logoColor=2EA043)
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2EA043?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/poojanparekh)
-[![Codeforces](https://img.shields.io/badge/Codeforces-2EA043?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Poojan_Parekh)
-[![LeetCode](https://img.shields.io/badge/LeetCode-2EA043?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/poojanparekh-26)
-[![Email](https://img.shields.io/badge/Email-2EA043?style=for-the-badge&logo=gmail&logoColor=white)](mailto:poojanparekh001@gmail.com)
-
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="./hero-dark.svg"/>
+<img src="./hero-light.svg" width="100%" alt="Poojan Parekh. B.Tech CSE student at Nirma University. Codes in Python, Java, C++ and SQL. Looking for internships in software, data and ML."/>
+</picture>
 </div>
 
-<br/>
+<p align="center">
+<a href="https://linkedin.com/in/poojanparekh"><img src="https://img.shields.io/badge/LinkedIn-238636?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="https://codeforces.com/profile/Poojan_Parekh"><img src="https://img.shields.io/badge/Codeforces-238636?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+<a href="https://leetcode.com/u/poojanparekh-26"><img src="https://img.shields.io/badge/LeetCode-238636?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+<a href="mailto:poojanparekh001@gmail.com"><img src="https://img.shields.io/badge/Email-238636?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-## About Me
+I practise problem solving in C++ and build projects with teammates at hackathons. Right now I'm strengthening my Python and SQL, and studying my own projects closely so I can explain and extend every part. I'm also on the executive committee of my university's CSI chapter, where I help organize webinars and seminars, and I led my team at HackNUthon 6.0.
 
-I'm a Computer Science student at Nirma University. I like building backend systems and full-stack apps, and I work on machine learning projects too. I care about getting the details right: correct calculations, safe transactions, and systems that keep working when something fails.
+<table>
+<tr>
+<td align="center" width="320"><b>1754</b><br/>LeetCode rating<br/><sub>peak 1819</sub></td>
+<td align="center" width="320"><b>1431</b><br/>Codeforces rating<br/><sub>Specialist</sub></td>
+<td align="center" width="320"><b>450+</b><br/>problems solved<br/><sub><a href="https://github.com/poojanparekh-26/DSA-with-CPP">see my solutions</a></sub></td>
+<td align="center" width="320"><b>Finalist</b><br/>Odoo Hackathon 2026<br/><sub>one of 857 teams</sub></td>
+</tr>
+</table>
 
-I solve problems on LeetCode and Codeforces, and I help organize technical events as an Executive Committee Member of the CSI chapter at my university.
+## Tech stack
 
-```yaml
-role: Software engineering student
-based_in: Ahmedabad, India
-open_to: Internships (remote welcome)
-cgpa: 8.69
-```
+**I code in** <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" height="24"/> <img src="https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" height="24"/> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" height="24"/> <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL" height="24"/>
 
-<br/>
+**Learning through projects** <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" height="24"/> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" height="24"/> <img src="https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white" alt="Express" height="24"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" height="24"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" height="24"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" height="24"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" height="24"/> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" height="24"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" height="24"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" height="24"/>
 
-## Tech Stack
+**Tools** <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" height="24"/> <img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub" height="24"/> <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" height="24"/> <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square" alt="ChatGPT" height="24"/>
 
-<div align="center">
+## Projects
 
-<img src="https://skillicons.dev/icons?i=py,java,js,ts,cpp&theme=dark" alt="Languages"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,fastapi,spring&theme=dark" alt="Frameworks"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,redis,prisma&theme=dark" alt="Databases"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=sklearn,git,github&theme=dark" alt="ML and tools"/>
-<br/><br/>
+Built with the help of AI coding tools, most of them in teams.
 
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-0D1117?style=flat-square&labelColor=0D1117&color=2EA043)
-![LightGBM](https://img.shields.io/badge/LightGBM-0D1117?style=flat-square&labelColor=0D1117&color=2EA043)
-![CatBoost](https://img.shields.io/badge/CatBoost-0D1117?style=flat-square&labelColor=0D1117&color=2EA043)
-![pandas](https://img.shields.io/badge/pandas-0D1117?style=flat-square&labelColor=0D1117&color=2EA043)
-![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=flat-square&labelColor=0D1117&color=2EA043)
+<table>
+<tr>
+<td width="640" valign="top">
+<b>DuoTech POS</b><br/>
+Point-of-sale system for a cafe (private repository).<br/>
+<b>My part:</b> the PostgreSQL schema, and the APIs for orders, payments, kitchen and QR ordering.<br/>
+<code>Node.js</code> <code>Express</code> <code>PostgreSQL</code>
+</td>
+<td width="640" valign="top">
+<b><a href="https://github.com/Het6518/PeoplePay">PeoplePay</a></b><br/>
+HR and payroll web app, built by a team of four for Odoo Hackathon 2026.<br/>
+<b>My part:</b> location-based check-ins, the dashboard, and PDF and CSV reports.<br/>
+<code>Node.js</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code>
+</td>
+</tr>
+<tr>
+<td width="640" valign="top">
+<b><a href="https://github.com/poojanparekh-26/CoreInventory_Odoo-Indus-Hackathon">CoreInventory</a></b><br/>
+Inventory management app with live stock updates.<br/>
+<b>My part:</b> the database schema, stock APIs and real-time updates.<br/>
+<code>Next.js</code> <code>Node.js</code> <code>SQLite</code> <code>Socket.IO</code>
+</td>
+<td width="640" valign="top">
+<b><a href="https://github.com/poojanparekh-26/ai-voice-detector">AI Voice Detector</a></b><br/>
+Experimental API that labels a voice clip as AI-generated or human.<br/>
+<b>My part:</b> the first version of the API, extraction of 30 audio features, and Docker setup.<br/>
+<code>Python</code> <code>FastAPI</code> <code>librosa</code> <code>scikit-learn</code>
+</td>
+</tr>
+<tr>
+<td width="640" valign="top">
+<b><a href="https://github.com/poojanparekh-26/Payment-Processing-System">Payment Processing System</a></b><br/>
+Service for transferring funds between accounts, with balance checks.<br/>
+<b>Solo project</b><br/>
+<code>Java</code> <code>Spring Boot</code> <code>Spring Data JPA</code>
+</td>
+<td width="640" valign="top">
+<b><a href="https://github.com/poojanparekh-26/Edge-Detection-in-Images">Edge Detection in Images</a></b><br/>
+Browser app that applies Sobel, Prewitt and Roberts edge detection to images.<br/>
+<b>Group project</b><br/>
+<code>React</code> <code>TypeScript</code> <code>Vite</code>
+</td>
+</tr>
+</table>
 
-</div>
 
-<br/>
 
-## Featured Projects
-
-| Project | What it is | Built with |
-|---|---|---|
-| **PeoplePay** | Payroll backend: gross and net pay from attendance, overtime, leave, and rule-based pay policies. Redis background pipeline for payslips with retries and an in-memory fallback. Geofenced attendance check-ins. | Node.js, Express, Prisma, PostgreSQL, Redis |
-| [**CoreInventory**](https://github.com/poojanparekh-26/Odoo-Indus-Hackathon-2026) | Inventory app that works offline (Service Worker plus an IndexedDB queue that syncs when the browser is back online), with real-time stock updates. | Next.js, Node.js, FastAPI, SQLite, Socket.IO |
-| [**Payment Processing System**](https://github.com/poojanparekh-26/Payment-Processing-System) | Fund-transfer service with balance checks, self-transfer prevention, and transaction history. Uses BigDecimal and `@Transactional` so a transfer is saved completely or not at all. | Java, Spring Boot, Spring Data JPA |
-| [**SuryaKiran**](https://github.com/poojanparekh-26/SuryaKiran) | Fault prediction for solar-inverter telemetry: a Random Forest, XGBoost, LightGBM, and CatBoost ensemble with Isolation Forest for anomalies. Fork of a team project from HACKaMINeD '26. | Python, FastAPI, scikit-learn |
-| [**Edge Detection in Images**](https://github.com/poojanparekh-26/Edge-Detection-in-Images) | Sobel, Prewitt, and Roberts edge detectors and Gaussian blur written from scratch over raw pixel data in the browser. | React, TypeScript, Vite |
-| [**AI Voice Detector**](https://github.com/poojanparekh-26/ai-voice-detector) | Audio classification API: MFCC and spectral features extracted with librosa, served with FastAPI. | Python, FastAPI, scikit-learn, librosa |
-
-<!-- Add a link for PeoplePay here once its repository is public:
-     [**PeoplePay**](https://github.com/poojanparekh-26/PeoplePay) -->
-
-<br/>
-
-## Achievements
-
-<div align="center">
-
-| Achievement | Detail |
-|---|---|
-| Odoo India Hackathon 2026 | Team placed 42nd in the final assessment among about 900 shortlisted teams from 20,000+ student participants (project: PeoplePay) |
-| HackNUthon 6.0 | Team lead |
-| LeetCode | Contest rating 1754 (peak 1819) |
-| Codeforces | Specialist, rating 1431 |
-| Academics | CGPA 8.69 at Nirma University |
-
-</div>
-
-<br/>
-
-## GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=poojanparekh-26&show_icons=true&theme=dark&hide_border=true&count_private=true&bg_color=0D1117&icon_color=2EA043" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojanparekh-26&layout=compact&theme=dark&hide_border=true&bg_color=0D1117" alt="Top Languages"/>
-
-<br/>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=poojanparekh-26&theme=dark&hide_border=true&background=0D1117&stroke=2EA043&ring=2EA043&fire=2EA043)](https://git.io/streak-stats)
-
-<br/>
-
-<img src="https://leetcard.jacoblin.cool/poojanparekh-26?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats"/>
-
-</div>
-
-<br/>
-
-## Get in Touch
-
-I'm open to internships and happy to chat about backend, full-stack, or machine learning work. The quickest way to reach me is email or LinkedIn.
+## Activity
 
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2EA043?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/poojanparekh)
-[![Email](https://img.shields.io/badge/Email-2EA043?style=for-the-badge&logo=gmail&logoColor=white)](mailto:poojanparekh001@gmail.com)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2EA043&height=120&section=footer" width="100%" alt="Footer"/>
-
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=poojanparekh-26&hide_border=true&background=0D1117&stroke=30363D&ring=39D353&fire=39D353&currStreakLabel=39D353&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=E6EDF3&dates=9198A1"/><img src="https://streak-stats.demolab.com?user=poojanparekh-26&hide_border=true&background=FFFFFF&stroke=D1D9E0&ring=1A7F37&fire=1A7F37&currStreakLabel=1A7F37" alt="GitHub streak" width="49%"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/poojanparekh-26?border=0&font=Inter&theme=dark&colors=%230d1117%2C%2330363d%2C%23e6edf3"/><img src="https://leetcard.jacoblin.cool/poojanparekh-26?border=0&font=Inter&theme=light" alt="LeetCode stats" width="49%"/></picture>
 </div>
