@@ -40,13 +40,13 @@ Built with the help of AI coding tools, most of them in teams.
 <td width="640" valign="top">
 <b>DuoTech POS</b><br/>
 Point-of-sale system for a cafe (private repository).<br/>
-<b>My part:</b> the PostgreSQL schema, and the APIs for orders, payments, kitchen and QR ordering.<br/>
+<b>Team project</b><br/>
 <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code>
 </td>
 <td width="640" valign="top">
 <b><a href="https://github.com/Het6518/PeoplePay">PeoplePay</a></b><br/>
 HR and payroll web app, built by a team of four for Odoo Hackathon 2026.<br/>
-<b>My part:</b> location-based check-ins, the dashboard, and PDF and CSV reports.<br/>
+<b>Team project</b><br/>
 <code>Node.js</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code>
 </td>
 </tr>
@@ -54,13 +54,13 @@ HR and payroll web app, built by a team of four for Odoo Hackathon 2026.<br/>
 <td width="640" valign="top">
 <b><a href="https://github.com/poojanparekh-26/CoreInventory_Odoo-Indus-Hackathon">CoreInventory</a></b><br/>
 Inventory management app with live stock updates.<br/>
-<b>My part:</b> the database schema, stock APIs and real-time updates.<br/>
+<b>Team project</b><br/>
 <code>Next.js</code> <code>Node.js</code> <code>SQLite</code> <code>Socket.IO</code>
 </td>
 <td width="640" valign="top">
 <b><a href="https://github.com/poojanparekh-26/ai-voice-detector">AI Voice Detector</a></b><br/>
 Experimental API that labels a voice clip as AI-generated or human.<br/>
-<b>My part:</b> the first version of the API, extraction of 30 audio features, and Docker setup.<br/>
+<b>Team project</b><br/>
 <code>Python</code> <code>FastAPI</code> <code>librosa</code> <code>scikit-learn</code>
 </td>
 </tr>
@@ -74,7 +74,7 @@ Service for transferring funds between accounts, with balance checks.<br/>
 <td width="640" valign="top">
 <b><a href="https://github.com/poojanparekh-26/Edge-Detection-in-Images">Edge Detection in Images</a></b><br/>
 Browser app that applies Sobel, Prewitt and Roberts edge detection to images.<br/>
-<b>Group project</b><br/>
+<b>Team project</b><br/>
 <code>React</code> <code>TypeScript</code> <code>Vite</code>
 </td>
 </tr>
